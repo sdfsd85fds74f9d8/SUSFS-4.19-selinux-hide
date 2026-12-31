@@ -1,4 +1,5 @@
 # SUSFS-4.19-selinux-hide
+> 已验证：GitHub Actions 可独立构建通过（run [52950093575](https://github.com/sdfsd85fds74f9d8/SUSFS-4.19-selinux-hide/actions/runs/52950093575)，2026-12-31）
 
 OPPO A57 5G (PFTM20 / MT6833 / Android 14 / 4.19.191, non-GKI) 自编译内核：
 
