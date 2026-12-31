@@ -41,7 +41,7 @@ jobs:
 
       - name: Stock config
         run: |
-          curl -sL -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github.raw" -o /tmp/stock.config https://api.github.com/repos/sdfsd85fds74f9d8/pftm20-ksu/contents/pftm20_stock.config
+          curl -sL -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" -H "Accept: application/vnd.github.raw" -o /tmp/stock.config https://api.github.com/repos/sdfsd85fds74f9d8/SUSFS-4.19-selinux-hide/contents/config/stock.config
           wc -l /tmp/stock.config
 
       - name: Toolchain - AOSP clang r383902
